@@ -1,19 +1,55 @@
-# PhoneBook Project
+# PhoneBook 📇
 
-A simple Java console application to manage contacts.  
-Built step by step as a learning project.
+A simple **Java console application** that simulates a basic phone book.  
+This project is a hands-on exercise in **object-oriented programming, data structures, and CRUD operations**.
 
-##  Features
-- Add contacts (Name, Surname, Email)
-- Display all contacts
-- Input validation
-- Clean output formatting
+Graduate Project from the **Hyperskill Java Track**.
 
-##  Versions
-- **Version 1.0**: Basic PhoneBook using `List<String>`
-- **Version 1.1**: Introduced `Contact` class with fields and `toString()`
-- **Version 1.2**: Switching to `Map` for key-based storage,search and delete features
-- **Version 1.3**: Integrate SQLite DB; implement add, search, delete, and sort contacts
+## Features
+- Add new contacts (name, phone number)
+- View all contacts
+- Search for a contact by name
+- Update or delete existing contacts
+- Simple console-based user interface
+
+## Technologies Used
+- Java SE
+- Object-Oriented Programming (OOP)
+- Console I/O
+- Basic data structures (e.g., lists or maps)
 
 ## How to Run
-Compile and run in IntelliJ IDEA or via command line.
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Dare2510/PhoneBook.git
+```
+2. Navigate to the project folder:
+```bash
+cd PhoneBook
+````
+3. Compile the Java files:
+```bash
+javac *.java
+````
+4. Run the application:
+```bash
+java Main
+
+Project Structure
+PhoneBook/
+│
+├── Main.java      # Entry point of the application
+├── Contact.java   # Represents a contact entry
+├── PhoneBook.java # Core logic for managing contacts
+└── README.md      # This file
+```
+Learning Goals
+
+Practice Java basics: loops, conditions, and user input
+
+Implement object-oriented concepts: classes, objects, encapsulation
+
+Handle CRUD operations: create, read, update, delete entries
+
+Work with simple data structures like lists or maps
